@@ -1,0 +1,8 @@
+
+
+
+Coffee ID: 008
+Coffee Name     : latte
+Coffee Type     : ice
+Coffee Price    : 95
+Coffee Stock    : 24

@@ -1,0 +1,13 @@
+
+
+
+
+
+
+
+
+Coffee ID: 002
+Coffee Name     : americano
+Coffee Type     : hot
+Coffee Price    : 90
+Coffee Stock    : 77

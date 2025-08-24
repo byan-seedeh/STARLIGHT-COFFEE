@@ -1,0 +1,9 @@
+
+
+
+
+Coffee ID: 011
+Coffee Name     : strawberry
+Coffee Type     : smoothies
+Coffee Price    : 150
+Coffee Stock    : 61

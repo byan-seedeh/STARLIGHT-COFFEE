@@ -1,0 +1,15 @@
+
+
+
+
+
+
+
+
+
+
+Coffee ID: 006
+Coffee Name     : americano
+Coffee Type     : ice
+Coffee Price    : 75
+Coffee Stock    : 58

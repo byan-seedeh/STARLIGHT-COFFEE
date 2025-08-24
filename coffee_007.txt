@@ -1,0 +1,17 @@
+
+
+
+
+
+
+
+
+
+
+
+
+Coffee ID: 007
+Coffee Name     : espresso
+Coffee Type     : ice
+Coffee Price    : 120
+Coffee Stock    : 43

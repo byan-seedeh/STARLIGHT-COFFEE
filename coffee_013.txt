@@ -1,0 +1,5 @@
+Coffee ID: 013
+Coffee Name     : orange
+Coffee Type     : smoothies
+Coffee Price    : 150
+Coffee Stock    : 82

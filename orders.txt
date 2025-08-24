@@ -1,0 +1,21 @@
+Order ID: 1_0936070025_20241017231947
+Product ID: 001 | Name: latte | Type: hot | Quantity: 2 | Subtotal: $180.00
+Product ID: 002 | Name: americano | Type: hot | Quantity: 1 | Subtotal: $90.00
+Product ID: 005 | Name: cappuccino | Type: hot | Quantity: 3 | Subtotal: $270.00
+Product ID: 017 | Name: orange | Type: fruity | Quantity: 2 | Subtotal: $190.00
+Total Price: $730.00
+-----------------------------------------------
+Order ID: 1_0936070025_20241017232013
+Product ID: 008 | Name: latte | Type: ice | Quantity: 3 | Subtotal: $285.00
+Product ID: 015 | Name: strawberry | Type: fruityer | Quantity: 2 | Subtotal: $190.00
+Total Price: $475.00
+-----------------------------------------------
+Order ID: 3_0878971223_20241017232137
+Product ID: 011 | Name: strawberry | Type: smoothies | Quantity: 20 | Subtotal: $3000.00
+Product ID: 017 | Name: orange | Type: fruity | Quantity: 5 | Subtotal: $475.00
+Total Price: $3475.00
+-----------------------------------------------
+Order ID: 3_0878971223_20241017232204
+Product ID: 009 | Name: mocha | Type: ice | Quantity: 6 | Subtotal: $570.00
+Total Price: $570.00
+-----------------------------------------------

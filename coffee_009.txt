@@ -1,0 +1,11 @@
+
+
+
+
+
+
+Coffee ID: 009
+Coffee Name     : mocha
+Coffee Type     : ice
+Coffee Price    : 95
+Coffee Stock    : 64

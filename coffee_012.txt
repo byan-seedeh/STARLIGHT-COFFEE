@@ -1,0 +1,10 @@
+
+
+
+
+
+Coffee ID: 012
+Coffee Name     : mixberry
+Coffee Type     : smoothies
+Coffee Price    : 150
+Coffee Stock    : 14

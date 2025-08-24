@@ -1,0 +1,17 @@
+
+
+
+
+
+
+
+
+
+
+
+
+Coffee ID: 018
+Coffee Name     : plum
+Coffee Type     : fruity
+Coffee Price    : 95
+Coffee Stock    : 51

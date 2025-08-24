@@ -1,0 +1,11 @@
+
+
+
+
+
+
+Coffee ID: 016
+Coffee Name     : mixberry
+Coffee Type     : fruity
+Coffee Price    : 95
+Coffee Stock    : 36

@@ -1,0 +1,17 @@
+
+
+
+
+
+
+
+
+
+
+
+
+Coffee ID: 010
+Coffee Name     : cappuccino
+Coffee Type     : ice
+Coffee Price    : 95
+Coffee Stock    : 27

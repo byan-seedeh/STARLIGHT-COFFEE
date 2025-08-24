@@ -1,0 +1,8 @@
+
+
+
+Coffee ID: 014
+Coffee Name     : plum
+Coffee Type     : smoothies
+Coffee Price    : 150
+Coffee Stock    : 27

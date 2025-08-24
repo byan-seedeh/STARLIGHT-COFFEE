@@ -1,0 +1,10 @@
+
+
+
+
+
+Coffee ID: 017
+Coffee Name     : orange
+Coffee Type     : fruity
+Coffee Price    : 95
+Coffee Stock    : 54

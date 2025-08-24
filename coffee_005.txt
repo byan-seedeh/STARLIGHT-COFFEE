@@ -1,0 +1,17 @@
+
+
+
+
+
+
+
+
+
+
+
+
+Coffee ID: 005
+Coffee Name     : cappuccino
+Coffee Type     : hot
+Coffee Price    : 90
+Coffee Stock    : 49

@@ -1,0 +1,12 @@
+
+
+
+
+
+
+
+Coffee ID: 003
+Coffee Name     : espresso
+Coffee Type     : hot
+Coffee Price    : 90
+Coffee Stock    : 12

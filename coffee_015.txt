@@ -1,0 +1,9 @@
+
+
+
+
+Coffee ID: 015
+Coffee Name     : strawberry
+Coffee Type     : fruityer
+Coffee Price    : 95
+Coffee Stock    : 39

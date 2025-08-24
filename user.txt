@@ -1,0 +1,3 @@
+1,muna lanke,0936070025,muna@gmail.com,Customer
+2,mumu ,0878971223,mumu@gmail.com,Cashier
+3,mumu mn,0878971223,mumu@gmail.com,Customer
